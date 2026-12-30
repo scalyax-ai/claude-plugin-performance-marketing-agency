@@ -6,7 +6,7 @@
 
 Your team runs Meta, TikTok, Google Ads and Snapchat for many ecommerce brands. Every question means opening each client's ad managers, their Shopify and their courier, one tab at a time.
 
-With this plugin, every client brand gets its own folder in Claude Code, connected live to everything that client runs, through [Analify](https://analify.scalyax.ai), the AI Business Brain and Ecommerce Operator. Open the client's folder and ask: "What did we actually make yesterday after ads, shipping and returns?", "Which ad sets lose money after returns?", "Audit last month's Meta and TikTok." Claude reads that client's live store and ad data through that client's own connection. Then it saves what it found to that client's Business Brain, so next week starts where you stopped.
+With this plugin, every client brand gets its own folder in Claude Code, connected live to everything that client runs, through [Analify](https://www.analify.ai), the AI Business Brain and Ecommerce Operator. Open the client's folder and ask: "What did we actually make yesterday after ads, shipping and returns?", "Which ad sets lose money after returns?", "Audit last month's Meta and TikTok." Claude reads that client's live store and ad data through that client's own connection. Then it saves what it found to that client's Business Brain, so next week starts where you stopped.
 
 Open. Ask. Approve. Done.
 
@@ -166,7 +166,7 @@ Connected in Analify, and available to Claude through the same client connection
 - **What is saved to a client's Brain:** findings, decisions, client rules, files in `reports/`, and session records from that client's folder, while autosave is on. Session records are cleaned of emails, phone numbers, card numbers and keys before they leave your computer, and Claude is told not to send passwords or customers' details. That cleaning is a safety net, not a guarantee: it can't spot a customer's name or street address, so don't paste customer lists into a client session.
 - **Revoke access** any time in Analify → Settings → Developer → Applications.
 
-Privacy policy: https://analify.scalyax.ai/en/privacy · Terms: https://analify.scalyax.ai/en/terms · Docs: https://analify-ai.readme.io/docs/mcp
+Privacy policy: https://www.analify.ai/privacy · Terms: https://www.analify.ai/terms · Docs: https://analify-ai.readme.io/docs/mcp
 
 ## Roll it out to your whole team
 
@@ -193,7 +193,7 @@ An owner of your Claude organization can install it for everyone, with auto-upda
 
 ## Support
 
-analify@scalyax.ai · https://analify.scalyax.ai/en/contact
+analify@scalyax.ai · https://www.analify.ai/contact
 
 ## License
 
